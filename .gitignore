@@ -1,0 +1,13 @@
+# Fichiers temporaires Word / Excel (créés quand un document est ouvert)
+~$*
+*.tmp
+*.bak
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Sauvegardes draw.io
+*.drawio.bkp
+.$*.drawio*
