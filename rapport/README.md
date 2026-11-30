@@ -16,11 +16,11 @@
 
 1. Page de garde : titre, EFREI, cours, Dr. Fadel, **noms et prénoms des 4 membres**, date
 2. Sommaire (automatique)
-3. Introduction (Benoit)
-4. Partie 1 — Analyse du SI (Benoit)
-5. Partie 2 — UML (Olivier)
+3. Introduction (Olivier)
+4. Partie 1 — Analyse du SI (Olivier)
+5. Partie 2 — UML (Benoit)
 6. Partie 3 — MERISE (Mardin)
-7. Partie 4 — Chiffre d'affaires (Benoit)
+7. Partie 4 — Chiffre d'affaires (Olivier)
 8. Partie 5 — Gestion des salles (Mardin)
 9. Partie 6 — ERP et Odoo (Noam)
 10. Conclusion (tous)

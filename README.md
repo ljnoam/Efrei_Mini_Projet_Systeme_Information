@@ -28,8 +28,8 @@ TechLogis est une entreprise fictive de logistique (60 employés, 12 000 article
 
 | Qui | Parties des consignes | Dossier(s) |
 |---|---|---|
-| **Benoit** | Partie 1 (Analyse du SI) + Partie 4 (Chiffre d'affaires) + Introduction du rapport | [`01_analyse_SI/`](01_analyse_SI/) · [`04_chiffre_affaires/`](04_chiffre_affaires/) |
-| **Olivier** | Partie 2 (UML : cas d'utilisation, classes, séquence) | [`02_UML/`](02_UML/) |
+| **Olivier** | Partie 1 (Analyse du SI) + Partie 4 (Chiffre d'affaires) + Introduction du rapport | [`01_analyse_SI/`](01_analyse_SI/) · [`04_chiffre_affaires/`](04_chiffre_affaires/) |
+| **Benoit** | Partie 2 (UML : cas d'utilisation, classes, séquence) | [`02_UML/`](02_UML/) |
 | **Mardin** | Partie 3 (MERISE : MCD, MLD, MOT) + Partie 5 (Gestion des salles) | [`03_MERISE/`](03_MERISE/) · [`05_gestion_salles/`](05_gestion_salles/) |
 | **Noam** | Partie 6 (ERP + Odoo) + modèle Word, page de garde et assemblage du rapport final | [`06_ERP_Odoo/`](06_ERP_Odoo/) · [`rapport/`](rapport/) |
 | **Tout le monde** | Référentiel commun, relecture croisée, conclusion, section « Répartition du travail » | [`00_commun/`](00_commun/) |
@@ -50,15 +50,15 @@ flowchart LR
     T["Noam<br/>Modèle Word + charte"]
     O["Noam<br/>Odoo installé"]
 
-    R --> P1["Benoit<br/>Partie 1"]
-    R --> UC["Olivier<br/>Use case"]
-    R --> CL["Olivier<br/>Classes"]
+    R --> P1["Olivier<br/>Partie 1"]
+    R --> UC["Benoit<br/>Use case"]
+    R --> CL["Benoit<br/>Classes"]
     R --> MCD["Mardin<br/>MCD"]
     CL <-.mêmes entités.-> MCD
-    CL --> SEQ["Olivier<br/>Séquence"]
+    CL --> SEQ["Benoit<br/>Séquence"]
     MCD --> MLD["Mardin<br/>MLD + MOT"]
     MLD --> P5["Mardin<br/>Partie 5 (tables salles)"]
-    P1 --> P4["Benoit<br/>Partie 4"]
+    P1 --> P4["Olivier<br/>Partie 4"]
     O --> P6["Noam<br/>Manips Odoo"]
     P6 -.capture du CA.-> P4
 
@@ -74,9 +74,9 @@ flowchart LR
 En clair :
 
 - **Personne ne commence ses diagrammes avant que le référentiel commun soit validé** ([`00_commun/referentiel.md`](00_commun/referentiel.md)). Sinon on se retrouve avec « Commande » dans l'UML et « BonDeCommande » dans le MCD.
-- **Olivier et Mardin** doivent garder le diagramme de classes et le MCD cohérents : mêmes entités, mêmes noms, mêmes liens. Parlez-vous !
+- **Benoit et Mardin** doivent garder le diagramme de classes et le MCD cohérents : mêmes entités, mêmes noms, mêmes liens. Parlez-vous !
 - **Mardin** fait le MCD/MLD **avant** les tables de la Partie 5 : ce sont les mêmes tables.
-- **Benoit** peut reprendre la capture du rapport de CA d'Odoo (Noam) dans la Partie 4, question 4.
+- **Olivier** peut reprendre la capture du rapport de CA d'Odoo (Noam) dans la Partie 4, question 4.
 - **Noam** fournit le modèle Word **dès la semaine 1**, pour que tout le monde écrive directement avec la bonne mise en page.
 
 ---
@@ -92,7 +92,7 @@ En clair :
 | **J4 — Rapport assemblé** | dim. 10 janv. | Noam a assemblé le rapport complet. Tout le monde le relit en entier. |
 | **Dépôt** | **dim. 17 janv.** | PDF final déposé sur Moodle (deadline réelle : 24 janv.). |
 
-**Relecture croisée :** Benoit ↔ Olivier, Mardin ↔ Noam.
+**Relecture croisée :** Olivier ↔ Benoit, Mardin ↔ Noam.
 
 ---
 
@@ -100,13 +100,13 @@ En clair :
 
 ```
 00_commun/            Consignes, référentiel commun, hypothèses, charte graphique
-01_analyse_SI/        Partie 1 — Benoit
-02_UML/               Partie 2 — Olivier
+01_analyse_SI/        Partie 1 — Olivier
+02_UML/               Partie 2 — Benoit
    sources/             fichiers éditables (.drawio, .mdj…)
    exports/             images PNG à insérer dans le rapport
 03_MERISE/            Partie 3 — Mardin
    sources/  exports/
-04_chiffre_affaires/  Partie 4 — Benoit
+04_chiffre_affaires/  Partie 4 — Olivier
 05_gestion_salles/    Partie 5 — Mardin
    schemas/             organigramme + schéma des tables
 06_ERP_Odoo/          Partie 6 — Noam

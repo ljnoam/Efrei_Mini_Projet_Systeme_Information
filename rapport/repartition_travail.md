@@ -5,10 +5,10 @@ Chacun complète **son** paragraphe : ce qu'il a fait, les difficultés rencontr
 ## Organisation générale
 _(à rédiger ensemble : GitHub, réunions, référentiel commun, relecture croisée…)_
 
-## Benoit — Parties 1 et 4, introduction
+## Olivier — Parties 1 et 4, introduction
 …
 
-## Olivier — Partie 2 (UML)
+## Benoit — Partie 2 (UML)
 …
 
 ## Mardin — Parties 3 et 5 (MERISE, gestion des salles)

@@ -1,6 +1,6 @@
 # Partie 4 — Gestion du chiffre d'affaires
 
-**Responsable : Benoit**
+**Responsable : Olivier**
 **Dépend de :** Partie 1 (indicateurs de la Q8), et de la capture du rapport de CA Odoo (Noam) pour la Q4, qui n'est pas bloquante
 **Données :** CA 2023 = 15 M€, 120 000 commandes, panier moyen 125 €, taux de retour 2 %
 
@@ -18,5 +18,5 @@ Livrables :
 - [ ] Bonus : une maquette simple de tableau de bord (Excel ou draw.io), exportée en PNG
 
 ### Fin
-- [ ] Corrections après la relecture d'Olivier
+- [ ] Corrections après la relecture de Benoit
 - [ ] Fichiers poussés sur GitHub

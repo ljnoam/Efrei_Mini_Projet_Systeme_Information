@@ -29,7 +29,7 @@ Livrables :
 - [ ] `odoo_05` : facture générée depuis la commande (si la politique de facturation est « quantités livrées », valider la livraison avant)
 - [ ] `odoo_06` : facture enregistrée comme **payée**
 - [ ] `odoo_07` : rapport du chiffre d'affaires du mois (Ventes → Rapports, ou Facturation → Analyse)
-- [ ] Envoyer `odoo_07` à Benoit pour la Partie 4
+- [ ] Envoyer `odoo_07` à Olivier pour la Partie 4
 - [ ] Texte : décrire chaque étape et expliquer **comment Odoo relie les modules** (une seule commande → stock réservé → facture → CA, sans ressaisie)
 
 ### Fin

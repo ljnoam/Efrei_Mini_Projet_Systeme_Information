@@ -1,8 +1,8 @@
 # Partie 1 — Analyse du Système d'Information
 
-**Responsable : Benoit**
+**Responsable : Olivier**
 **Dépend de :** référentiel commun validé (acteurs)
-**Alimente :** Partie 4 (indicateurs), use case d'Olivier (acteurs)
+**Alimente :** Partie 4 (indicateurs), use case de Benoit (acteurs)
 
 Livrable : `partie1_analyse_SI.docx`, rédigé avec le modèle Word du groupe.
 
@@ -27,5 +27,5 @@ Livrable : `partie1_analyse_SI.docx`, rédigé avec le modèle Word du groupe.
 - [ ] Rédiger `introduction.docx` : présentation de TechLogis, problématique, annonce du plan (10-15 lignes)
 
 ### Fin
-- [ ] Corrections après la relecture d'Olivier
+- [ ] Corrections après la relecture de Benoit
 - [ ] Fichiers finaux poussés sur GitHub

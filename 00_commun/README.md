@@ -13,12 +13,12 @@ Ce dossier contient ce qui est **partagé par tout le groupe**. On prévient sur
 
 ### Étape 0 — à faire AVANT tout le reste (jalon J0 : dim. 6 déc.)
 - [ ] Tout le monde a lu les consignes en entier
-- [ ] Olivier + Mardin proposent la liste des entités et de leurs attributs dans `referentiel.md`
-- [ ] Benoit propose la liste des acteurs internes et externes dans `referentiel.md`
+- [ ] Benoit + Mardin proposent la liste des entités et de leurs attributs dans `referentiel.md`
+- [ ] Olivier propose la liste des acteurs internes et externes dans `referentiel.md`
 - [ ] Le groupe valide le référentiel (on coche quand les 4 sont d'accord)
 
 ### À la fin
-- [ ] Relecture croisée : Benoit relit la Partie 2 (Olivier), Olivier relit les Parties 1 + 4 (Benoit)
+- [ ] Relecture croisée : Olivier relit la Partie 2 (Benoit), Benoit relit les Parties 1 + 4 (Olivier)
 - [ ] Relecture croisée : Mardin relit la Partie 6 (Noam), Noam relit les Parties 3 + 5 (Mardin)
 - [ ] Chacun écrit 3-4 lignes dans `rapport/repartition_travail.md` : ce qu'il a fait, les difficultés, ce qu'il a appris
 - [ ] La conclusion du rapport est écrite ensemble (dans `rapport/conclusion.md`)

@@ -1,6 +1,6 @@
 # Partie 2 — UML
 
-**Responsable : Olivier**
+**Responsable : Benoit**
 **Dépend de :** référentiel commun validé (acteurs + entités)
 **À coordonner avec :** Mardin (le diagramme de classes et le MCD doivent être cohérents)
 
@@ -35,5 +35,5 @@ Livrables :
 - [ ] Texte : description étape par étape
 
 ### Fin
-- [ ] Corrections après la relecture de Benoit
+- [ ] Corrections après la relecture d'Olivier
 - [ ] Sources et exports poussés sur GitHub

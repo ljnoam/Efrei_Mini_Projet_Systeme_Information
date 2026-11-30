@@ -1,13 +1,13 @@
 # Référentiel commun TechLogis
 
-> **Ce fichier fait foi.** L'UML (Olivier), le MERISE (Mardin), l'analyse (Benoit) et la partie salles utilisent **exactement** ces noms.
+> **Ce fichier fait foi.** L'UML (Benoit), le MERISE (Mardin), l'analyse (Olivier) et la partie salles utilisent **exactement** ces noms.
 > Une modification ? On prévient le groupe d'abord.
 
 Statut : ⬜ en cours de rédaction / ✅ validé par les 4 (remplacer quand c'est validé)
 
 ---
 
-## 1. Acteurs (proposés par Benoit)
+## 1. Acteurs (proposés par Olivier)
 
 ### Internes
 | Acteur | Effectif | Rôle dans le SI |
@@ -28,7 +28,7 @@ Statut : ⬜ en cours de rédaction / ✅ validé par les 4 (remplacer quand c'e
 
 ---
 
-## 2. Entités / classes (proposées par Olivier + Mardin)
+## 2. Entités / classes (proposées par Benoit + Mardin)
 
 Pour chaque entité : nom au singulier avec une majuscule, identifiant, principaux attributs.
 
